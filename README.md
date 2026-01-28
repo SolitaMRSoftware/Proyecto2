@@ -4,18 +4,18 @@ Este proyecto está desarrollado en Python. **Procesa una lista de registros de 
     
 ## Funcionalidad principal
 
--Sólo se consideran registros con estado válido
--Las intervenciones deben ser mayores a 0
--El tipo debe ser "media" o "mayor"
--Los registros con clave faltante se ignoran
+- Solo se consideran los registros:
+  - Con estado "valido"
+  - Las intervenciones deben ser mayores a 0
+  - El tipo debe ser "media" o "mayor"
+  - Los registros con clave faltante se ignoran
 
 
-##Retorna:
+- Retorna:
+  - Un diccionario con un resumen por unidad, acumulando el total de intervenciones y la cantidad de registros válidos considerados.
 
--Un diccionario con un resumen por unidad, acumulando el total de intervenciones y la cantidad de registros válidos considerados.
 
-
-##Estructura de salida:
+## Estructura de salida:
     {
        "Unidad": {
            "total intervenciones": int,
@@ -44,3 +44,4 @@ resumen = analisis_intervenciones(intervenciones_diarias)
 print(resumen)  # Salida esperada  {'Logística': {'total intervenciones': 5, 'registros contados': 2}, 'IT': {'total intervenciones': 6, 'registros contados': 2}}
 
 ```
+
