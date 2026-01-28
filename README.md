@@ -1,6 +1,6 @@
-# Proyecto 2 -Procesamiento de datos
+# Proyecto 2 - Procesamiento de datos
 
-Este proyecto está desarrolado en Python. **Procesa una lista de registros de intervenciones. **
+Este proyecto está desarrollado en Python. **Procesa una lista de registros de intervenciones. **
     
 ## Funcionalidad principal
 
@@ -13,6 +13,7 @@ Este proyecto está desarrolado en Python. **Procesa una lista de registros de i
 ##Retorna:
 
 -Un diccionario con un resumen por unidad, acumulando el total de intervenciones y la cantidad de registros válidos considerados.
+
 
 ##Estructura de salida:
     {
